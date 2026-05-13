@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <img src="garuda.jpg" alt="">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jobFinder - Alfito hizkhia</title>
+    <link rel="stylesheet"
+     href="style.css">
+</head>
+<body>
+    <h1>jobFinder</h1>
+
+    <div class="from">
+     <input type="text" id=title"
+    placeholder="pekerjaan">
+        <input type="text" id="company"
+    placeholder="nama perusahaan">
+        <select id="category">
+            <option value="IT">IT</option>
+            <option value="admin">admin</option>
+            <option value="desain">desain</option>
+        </select>
+            <button onclick="addjob()">tambah
+            </button>
+        </div>
+
+        <input type="text" id="search"
+      placeholder="cari pekerjaan..."
+      onkeyup="searchjob()">
+
+      <div id="jobList"></div>
+
+      <script src="script.js"></script>
+ </body>
+ </html>              
